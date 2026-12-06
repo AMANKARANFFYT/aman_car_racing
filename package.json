@@ -1,0 +1,15 @@
+{
+  "name": "aman-carnight",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AMAN CARNIGHT - offline night racing game",
+  "dependencies": {
+    "@capacitor/android": "latest",
+    "@capacitor/cli": "latest",
+    "@capacitor/core": "latest",
+    "@capacitor/app": "latest"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "latest"
+  }
+}

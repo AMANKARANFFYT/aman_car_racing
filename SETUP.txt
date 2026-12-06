@@ -1,0 +1,18 @@
+AMAN CARNIGHT - SETUP (Hindi/Hinglish)
+
+1) Is poore folder (AmanCarNight) ko phone me Download me rakho.
+2) GitHub me token banao: Settings > Developer settings > Personal access
+   tokens > Tokens (classic) > scopes: repo + workflow.
+3) Termux me:
+     cd ~/storage/downloads/AmanCarNight
+     bash push.sh
+   Token paste karo (dikhega nahi) aur Enter dabao.
+4) GitHub repo > Actions > latest run (hari tick) > Artifacts >
+   AmanCarNight-debug-apk download karke install karo.
+5) Kaam hone ke baad token GitHub se DELETE kar do.
+
+App naam: AMAN CARNIGHT | Package: com.amankaran.carnight
+Pickups: Speed Boost, Shield, Coin, Time bonus.
+
+Maps: 6 tracks x 5 environments (Night, Day, Sunset, Moon, Snow).
+Lobby me map ke neeche environment chuno. Moon par weather nahi hota.

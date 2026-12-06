@@ -1,0 +1,28 @@
+APP NAME: AMAN CARNIGHT
+SHORT DESCRIPTION (80 chars): Drift, boost and race rainy night highways against the clock. Fully offline.
+FULL DESCRIPTION:
+AMAN CARNIGHT is a fast arcade racer. Race the clock, survive the traffic or beat your rivals on 8 tracks, day or night.
+- Drift through curves to charge your nitro, then hit boost
+- Weave through traffic for near-miss combos and bonus score
+- Eight tracks: Sea Link, City Loop, Neon Docks, Desert Run, Mountain Pass, Aurora Ice, Jungle Ravine and Lava Ridge
+- Five environments: Night, Day, Sunset, Moon and Snow
+- Match lobby: pick your map, mode, car and race against up to 3 AI rivals
+- Five modes: Time Attack, Survival, Race, Drift Challenge and Duel
+- 10 cars with different shapes: Apex, Cruiser, Muscle, Rally, Phantom, Titan SUV, Hauler, Viper, Comet and Drifter
+- Paint any car in 10 colors or a custom rainbow color
+- Every car has its own speed, acceleration and grip; perfect-start boost and slipstreaming
+- Lap times and live mini-map in races
+- Collect speed boosters, shields, coins and time bonuses on the road
+- Earn coins and upgrade top speed and nitro efficiency
+- Rich visuals: rain, snow, haze, glowing taillights, headlight beams, drift smoke, skid marks and crash damage
+- Traffic with sedans, SUVs, trucks, sports cars and police cars that change lanes and honk
+- Achievements, daily missions and a local Top 5 leaderboard
+- Ghost car of your best run, police chases, gamepad support
+- English and Hindi, separate music and effects volume, backup code
+- Button or tilt steering, Low/High graphics for older phones
+- Works completely offline, no ads, no account
+CATEGORY: Game > Racing
+DATA SAFETY: no data collected, no data shared.
+CONTENT RATING: answer the questionnaire honestly (no violence, no gambling) - expect Everyone.
+PRIVACY POLICY: host store/privacy-policy.html (GitHub Pages works) and paste the URL. Put your email in it first.
+SCREENSHOTS: store/screenshots/ (1920x1080 landscape)
